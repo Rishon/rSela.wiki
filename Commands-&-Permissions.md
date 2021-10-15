@@ -17,3 +17,7 @@ rSela • Commands & Permissions
 -> /serversend <server> <server> | ``rsela.command.serversend``
 
 -> /clearchat <server/all> | ``rsela.command.clearchat``
+
+-> /muteserver | ``rsela.command.muteserver``
+
+-> /messagetoggle | ``rsela.command.messagetoggle``
